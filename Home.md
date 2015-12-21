@@ -13,7 +13,7 @@ Module permettant de transferer en typant des données d'une table à une autre.
 ## Mise en place
 
 * [[Intégration|Intégration de codjo-shipment]] dans un projet
-* [[Utilisation|Utilisation de codjo-shipment]]
+* Utilisation
 
 ## Utilisation avancée
 
